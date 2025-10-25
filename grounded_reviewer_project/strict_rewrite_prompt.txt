@@ -1,0 +1,1 @@
+Rewrite `summary` so that every sentence is fully supported by its evidence quotes. Remove unsupported items. Return valid JSON.

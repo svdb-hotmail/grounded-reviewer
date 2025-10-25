@@ -1,0 +1,1 @@
+For a given sentence, find up to 3 shortest supporting quotes with precise locations (page/paragraph/section). If none, answer "Not stated".

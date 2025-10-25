@@ -1,0 +1,26 @@
+{
+  "doc_info": {
+    "title": "",
+    "authors": "",
+    "venue_or_context": "",
+    "date": "",
+    "doc_id": ""
+  },
+  "summary": [],
+  "key_claims": [],
+  "methods_audit": [],
+  "errors_or_risks": [],
+  "missing_info": [],
+  "replication_readiness": {
+    "code_available": "not stated",
+    "data_available": "not stated",
+    "repro_steps": []
+  },
+  "figures_tables_referenced": [],
+  "coverage_stats": {
+    "n_summary_sentences": 0,
+    "n_claims": 0,
+    "n_errors": 0,
+    "percent_items_with_evidence": 0
+  }
+}

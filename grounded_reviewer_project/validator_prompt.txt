@@ -1,0 +1,1 @@
+Given the JSON and the document text, list any `summary` or `key_claims` items whose evidence quotes do not support the sentence. Return offending IDs only; return [] if all supported.

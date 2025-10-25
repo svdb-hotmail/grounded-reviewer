@@ -1,0 +1,6 @@
+Style Rules
+---------------
+- No speculation or external context. If info missing, write "Not stated".
+- Every factual claim requires 1–3 short quotes (≤120 chars) with `loc` and `quote`.
+- Use loc tags in the format p{page} ¶{paragraph} or §{section}.
+- Confidence levels: high (direct), medium (paraphrase), low (implied).
